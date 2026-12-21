@@ -1,0 +1,46 @@
+{
+  "name": "@blackward-llc/volatile-web-audit",
+  "version": "0.1.0",
+  "description": "Zero-dependency browser storage forensics and volatile RAM-only session verifier for web applications (IndexedDB, LocalStorage, SessionStorage, Cache API, Service Workers).",
+  "license": "Apache-2.0 OR MIT",
+  "type": "module",
+  "main": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.js"
+    }
+  },
+  "files": [
+    "src/",
+    "dist/",
+    "LICENSE-APACHE",
+    "LICENSE-MIT",
+    "README.md",
+    "SECURITY.md"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": [
+    "privacy",
+    "security",
+    "forensics",
+    "indexeddb",
+    "localstorage",
+    "webassembly",
+    "ram-only",
+    "blackward",
+    "hadal-zone"
+  ],
+  "author": "Blackward LLC",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/blackward-llc/volatile-web-audit.git"
+  },
+  "homepage": "https://hadalzone.io/blog/ram-only-paired-web-vs-browser-storage/",
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
